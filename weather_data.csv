@@ -1,0 +1,5 @@
+City,Temperature,Condition,Humidity,Wind_speed
+Louisville,57.0,"{'text': 'Overcast', 'icon': '//cdn.weatherapi.com/weather/64x64/day/122.png', 'code': 1009}",81,12.1
+Lexington-Fayette,55.0,"{'text': 'Overcast', 'icon': '//cdn.weatherapi.com/weather/64x64/day/122.png', 'code': 1009}",83,19.2
+Herndon,41.2,"{'text': 'Overcast', 'icon': '//cdn.weatherapi.com/weather/64x64/day/122.png', 'code': 1009}",76,5.6
+Banepa,44.8,"{'text': 'Clear', 'icon': '//cdn.weatherapi.com/weather/64x64/night/113.png', 'code': 1000}",70,2.2
